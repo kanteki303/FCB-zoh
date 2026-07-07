@@ -1,0 +1,5 @@
+git init - is used to initialized a local repository
+
+commit - is a snapshot or a version of the project.
+
+git commit -m "Commit message"
