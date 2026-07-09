@@ -1,0 +1,160 @@
+/* 
+	CSS Rule Syntax:
+		selector {
+	
+			propertyA: valueA;
+			propertyB: valueB;
+		}
+
+ */
+
+/*Universal Selector symbol	(*)	
+When we use universal selector, it will target all elements in our webpage.
+
+
+*/
+/*font-family property changes the style of the font.*/
+/*For a selector to be prioritize us !important*/
+* {
+	font-family: "Courier New", monospace;
+
+	/*CSS Reset Rule, it will reset the 
+	default margin of browser*/
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/*Type Selector (tag)
+type selector targets elements with the same tag
+
+*/
+
+h1 {
+	font-family:"Tahoma", sans-serif;
+}
+/*background-color is a CSS property that allows
+us to update the background color of an element*/
+body {
+		/*background-color: skyblue;*/
+
+
+		background-image: url(https://c4.wallpaperflare.com/wallpaper/43/1003/707/anime-your-name-kimi-no-na-wa-mitsuha-miyamizu-wallpaper-preview.jpg);
+		background-repeat: no-repeat; 
+		/*repeat-x it will only repeat horionzatal
+		repeat-y vertical in this part only image is repeated*/
+		background-size: cover; 
+		/*you can use 100% it will cover 100 percent of 
+		you viewport, cover comand is for the website
+		is to be covered all*/
+		background-position: center;
+		background-attachment: fixed;
+}
+
+/*text- align is a CSS property that allows
+us to set the alignment of our elements*/
+
+section {
+	text-align: center;
+}
+
+/*Class Selector (.className)
+Class Selector is used to target elements in
+the same class.
+*/
+
+/*font-size is a CSS property that determines
+or set the size of the text of an element.
+px stands for pixel*/
+.nav-link{
+	font-size: 18px;
+}
+
+nav{
+	background-color: white;
+	text-align: center;
+	/*to add more space use padding use margin to increase the
+	vertical space*/
+	padding: 15px;
+}
+
+/*color is a CSS property that changes the text
+color of an element text*/
+.title{
+	/*color: green;*/
+
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+/*ID selector 
+Is use to target specific element with the
+declared ID
+*/
+
+/*rem is a unit in CSS which is called 
+the root element and its size is referece the
+font-size of the root element 2 rem meaning 32 pixels
+1 rem is equal to 16 pixels rem is based on universal font size*/
+#hello{
+	color: black;
+	font-size: 2rem;
+}
+
+/*height is a CSS property that changes the 
+vertical dimensions of an element
+Width is a CSS property that changes the horizontal
+dimensions of an element*/
+#logo {
+
+	height: 300px;
+	width: 300px;
+/*THis is the reason it become circle*/
+	border-radius: 150px;
+
+	margin-top: 2rem;
+	margin-bottom: 2rem;
+}
+
+/*Type selector*/
+/*To remove the underline of hyperlink*/
+a {
+	text-decoration: none;
+}
+
+.module-card{
+
+	height: 350px;
+	width: 850px;
+	padding: 20px;
+	border: 2px solid black;
+	background-color: white;
+/*Margin unlike padding are the spaces outside of
+the element*/
+	margin-bottom: 30px;
+	margin-top: 30px;
+	text-align: center;
+	border-radius: 10px;
+
+	/*automatically Center the image*/
+
+	margin-left: auto;
+	margin-right: auto;
+
+}
+
+/*WIthout border /box, it is not included the padding and margin,
+if margin and padding is included in reset rule*/
+
+/*Overflowing is when content exceeds the spaces
+of its containing box or container.*/
+
+#modules {
+	margin-top: 30px;
+	margin-bottom: 30px;
+}
+
+.module-image {
+	height: 200px;
+	width: 200px;
+}
