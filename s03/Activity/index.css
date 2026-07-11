@@ -1,0 +1,117 @@
+* {
+
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+
+}
+
+* {
+
+	font-family: "calibri", sans-serif;
+}
+
+nav {
+	padding-right: 16px;
+	padding-left: 16px;
+	padding-bottom: 16px;
+	padding-top: 16px;
+	background-color: maroon;
+	text-align: center;
+}
+
+.nav-link a {
+
+	color: yellow;
+	margin-right: 0px;
+	margin-left: 0px;
+}
+
+a {
+	text-decoration: none;
+}
+
+div {
+	text-align: center;
+}
+
+#profile {
+	height: 300px;
+	width: 300px;
+
+	margin-top: 50px;
+	margin-bottom: 50px;
+}
+
+#name {
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+#title {
+	margin-top: 25px;
+	margin-bottom: 25px;
+}
+
+#intro {
+	width: 500px;
+	margin: auto;
+}
+
+#tools {
+	text-align: center;
+	margin-top: 75px;
+	margin-bottom: 75px;
+}
+
+#tools-title {
+	margin-bottom: 50px;
+}
+
+.tools-img {
+	height: 150px;
+	width: 150px;
+
+	margin-right: 20px;
+	margin-left: 20px;
+}
+
+#projects {
+
+	text-align: center;
+
+}
+
+#projects h2 {
+	height: 75px;
+}
+
+.card h3 {
+	height: 25px;
+}
+
+.card {
+	background-color: maroon;
+	height: 400px;
+	width: 600px;
+	margin-right: auto;
+	margin-left: auto;
+}
+
+.card-img {
+	height: 350px;
+	width: 350px;
+}
+
+
+
+#contact {
+	text-align: center;
+	padding: 20px;
+	margin: 5px;
+	background-color: maroon;
+}
+
+#contact a {
+	color: yellow;
+}
